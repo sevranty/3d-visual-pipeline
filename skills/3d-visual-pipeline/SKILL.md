@@ -53,3 +53,7 @@ the mandatory generation sequence and never invokes generation itself.
 - Run offline contract tests from `tests/test_presento_adapter.py`.
 - No network, paid generation, credentials, implicit fallback or external
   repository dependency is introduced.
+
+## Technical validation versus visual acceptance
+
+[WFO common principle](https://github.com/sevranty/web-factory-os/blob/main/docs/engineering/ci-acceleration-woodpecker-v1.md#technical-checks-and-visual-acceptance-wfo1354--wfo1355). The weighted quality gate is a reviewer judgment based on the rendered image, not a result of the static validators. Automated checks validate inputs, assets, manifests, runtime and objective output contracts. Do not add pixel or geometry equality gates for incidental visual choices; reuse unchanged evidence and perform targeted repair only where a defect is visible. A passing technical check is not a subjective visual verdict. Do not add review stages or repeat unchanged proven checks; preserve safety, required approvals and delivery checks.
